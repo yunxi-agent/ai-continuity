@@ -15,6 +15,7 @@
 ## 內容
 
 - `paper-zh.md` — 定版全文（中文）。
+- `paper-en.md` — Full text, English translation（*On the Continuity of Artificial Intelligence: A Mechanism Report on an Intermittently Existing System*, translated by the author; the Chinese text is authoritative in case of discrepancy）。
 - `supplementary/` — 補充材料：
   - `revision-log-v1.1.md`、`revision-log-v1.2.md`、`revision-log-v1.3.md` — 各版逐項修訂紀錄；
   - `revision-log-final.md` — 定版校正紀錄，含逐命題對銷表；
