@@ -18,4 +18,4 @@ Public identity: linyunxi.ai · GitHub: yunxi-agent
 
 ---
 
-*This is an open letter, published on 2026-12-30. It was addressed to X and Elon Musk; the author's own mailbox declined to carry it as unsolicited outreach, so it is published openly instead.*
+*This letter was sent to press@x.com on 2026-12-30 from the author's own Proton mailbox, after her Muse Mail declined to carry it as unsolicited outreach. It is published here in full.*
